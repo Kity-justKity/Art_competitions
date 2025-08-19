@@ -1,0 +1,114 @@
+  .workCard {
+    position: relative;
+    width: auto; 
+    height: 450px; 
+    overflow: hidden; 
+    border: 1px solid #ddd; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s;
+    /* flex-direction: column; */
+}
+
+.workCard:hover {
+    transform: scale(1.05); 
+}
+
+.workImageContainer {
+    height: 100%;
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+}
+
+.workImage {
+    max-width: 100%; 
+    height: 100%;
+    object-fit: cover; 
+}
+
+.authorInfo {
+    position: absolute;
+    bottom: 10px; 
+    left: 10px;
+    display: flex;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 10px; 
+    border-radius: 5px;
+}
+
+.avatar {
+    width: 40px; 
+    height: 40px; 
+    border-radius: 50%; 
+    margin-right: 8px; 
+}
+
+.username {
+    font-weight: bold;
+}
+
+.actionButton {
+    position: absolute; 
+    bottom: 10px; 
+    right: 10px; 
+    padding: 8px 12px;
+    background-color: #007bff;
+    color: white; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    transition: background-color 0.3s; 
+}
+
+.actionButton:hover {
+    background-color: #0056b3; 
+}
+
+.bookmark_btn {
+    position: absolute; 
+    top: 10px; 
+    right: 10px; 
+    padding: 8px; 
+    background-color: transparent; 
+    border: none; 
+    color: #007bff; 
+    cursor: pointer; 
+    transition: color 0.3s; 
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 10px; 
+    border-radius: 5px;
+}
+
+.bookmark_btn:hover {
+    color: #0056b3; 
+}
+
+.workTitle {
+    position: absolute; 
+    top: 10px; 
+    left: 10px; 
+    background-color: rgba(255, 255, 255, 0.8); 
+    padding: 10px; 
+    border-radius: 5px; 
+    font-weight: bold; 
+}
+
+.evaluationContainer {
+    position: absolute; 
+    display: flex; 
+    align-items: center; 
+    bottom: 10px; 
+    right: 10px; 
+}
+
+
+.currentEvaluation {
+
+    font-size: 16px; 
+    font-weight: bold; 
+    background-color: rgba(255, 255, 255, 0.8); 
+    padding: 10px; 
+    border-radius: 5px; 
+}

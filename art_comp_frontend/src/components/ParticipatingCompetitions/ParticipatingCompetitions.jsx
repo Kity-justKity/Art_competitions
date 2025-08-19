@@ -1,0 +1,84 @@
+import styles from "./styles.module.css";
+import {useEffect, useState} from "react";
+
+import CompetitionPreview from '@/components/CompetitionPreview/CompetitionPreview.jsx';
+import CompetitionService from '@/api/CompetitionService.jsx';
+
+import { useAuth } from '@/context/AuthContext';
+
+const ParticipatingCompetitions = () =>{
+    const [competitions, setCompetitions] = useState(null);
+    const [isFullView, setIsFullView] = useState(false);
+    const { user } = useAuth();
+
+
+
+    const getCompetitions = async () => {
+        try {
+            const data = await CompetitionService.getPr();
+            setCompetitions(data || []);
+        } catch (err) {
+            console.log(err.message);
+            setCompetitions([]);
+        }
+    };
+
+    useEffect(() => {
+        getCompetitions();
+    }, []);
+
+    return(
+        <>
+
+
+        <div className={styles.main_content}>
+        <h2>Участвую в конкурсах</h2>
+            <div className={styles.search_container}>
+                <div className={styles.display_options}>
+                    <button 
+                        // className="info-toggle" title="Кратко" onClick={/*() => setIsFullView(!isFullView)*/}
+                        //<img src="info-icon.png" alt="Кратко"/>
+                        className={styles.view_toggle} 
+                        title={isFullView ? "Краткий вид" : "Подробный вид"}
+                        onClick={() => setIsFullView(!isFullView)}
+                        >
+                        {/* <img 
+                            src={isFullView ? "/icons/view-compact.svg" : "/icons/view-expanded.svg"} 
+                            alt="Переключить вид"
+                        /> */}
+                        {isFullView ? "Краткий вид" : "Подробный вид"}
+
+                    </button>
+                </div>
+            </div>
+
+            <div className={styles.competition_list_container}>
+            
+            <div>
+            {competitions === null ? (
+    <div>Загрузка...</div>)
+    : (
+
+                <ul className={styles.competition_list}>
+                {(competitions && competitions.length > 0) ? (
+                <>
+                    
+                {competitions
+                .filter(comp => comp?.id)
+                .map((comp) => (
+                    <CompetitionPreview key={comp.id} comp={comp} isFullView={isFullView} />
+                ))}
+                </>
+            ) : <h2>Вы еще приняли участие ни в одном конкурсе</h2>}
+                </ul>
+)}
+            </div>
+            </div>
+        </div>
+        </>
+    )
+}
+
+
+
+export default ParticipatingCompetitions;

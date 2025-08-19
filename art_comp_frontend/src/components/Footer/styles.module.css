@@ -1,0 +1,45 @@
+.footer {
+    background-color: #f8f9fa;
+    padding-bottom: 15px;
+    text-align: center;
+    border-top: 1px solid #dee2e6;
+    width: 100%;
+}
+
+.footer h4{
+    margin-bottom: 10px;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #007bff;
+    transition: color 0.3s;
+}
+
+.nav a:hover {
+    color: #0056b3;
+}
+
+.contact {
+    margin-top: 15px;
+    font-size: 15px;
+    color: #333;
+}
+
+.emailLink {
+    color: #007bff;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.emailLink:hover {
+    text-decoration: underline;
+}

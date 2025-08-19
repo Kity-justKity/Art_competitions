@@ -1,0 +1,132 @@
+.main_content {
+    flex: 1;
+    padding: 20px;
+    margin-left: 20px;
+    background-color: #ffffff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    min-width: 0;
+    /* width: 100%;    */
+    box-sizing: border-box;
+    min-height: 200px;
+    align-self: flex-start
+}
+
+
+
+.competition_list_container {
+  width: 100%;
+  
+}
+
+.competition_list{
+    list-style-type:  none;
+    padding: 0px;
+}
+
+/* .search_container{
+    display: flex;
+
+    align-items: center;
+    margin-bottom: 20px;
+} */
+
+
+/* .container {
+    display: flex;
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+  } */
+  
+  /* .main_content {
+    flex: 1;
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  } */
+  
+  .search_container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .search_container form {
+    display: flex;
+    flex: 1;
+    max-width: 600px;
+    gap: 10px;
+  }
+  
+  .search_container input[type="text"] {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+  }
+  
+  .search_container input[type="text"]:focus {
+    outline: none;
+    border-color: #4285f4;
+  }
+  
+  .search_container input[type="submit"] {
+    background-color: #4285f4;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s;
+  }
+  
+  .search_container input[type="submit"]:hover {
+    background-color: #3367d6;
+  }
+  
+  .display_options {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .display_options button {
+    background: none;
+    border: 3px solid #f0f0f0;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+  }
+  
+  .display_options button:hover {
+    background-color: #f5f5f5;
+  }
+  
+  .display_options img {
+    width: 24px;
+    height: 24px;
+  }
+  
+  /* .competition_list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  } */
+  
+  .no_results {
+    text-align: center;
+    color: #757575;
+    margin-top: 50px;
+    font-size: 18px;
+  }

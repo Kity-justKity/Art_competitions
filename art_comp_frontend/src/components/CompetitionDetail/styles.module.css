@@ -1,0 +1,134 @@
+  .competitionContainer {
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    width: 1100px;
+}
+
+.competitionHeader {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.competitionHeader h1 {
+    margin: 0;
+    font-size: 2em;
+    color: #333;
+}
+
+.competitionHeader p {
+    font-size: 1.2em;
+    color: #666;
+}
+
+.competitionHead{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.competitionInfo {
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+}
+
+.infoBlock {
+    margin: 10px 0;
+}
+
+.infoBlock h3 {
+    margin: 0;
+    font-size: 1.5em;
+    color: #007bff;
+}
+
+.stageTabs {
+    display: flex;
+    margin: 20px 0;
+}
+
+.stageTab {
+    padding: 10px 15px;
+    margin: 0 10px ;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    color: #007bff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.stageTab:hover {
+    background-color: #e2e6ea;
+}
+
+.active {
+    background-color: #007bff;
+    color: white;
+}
+
+.stageInfo {
+    margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+}
+
+.workTabs {
+    display: flex;
+    margin: 20px 0;
+}
+
+.workTab {
+    padding: 10px 15px;
+    margin: 0 10px ;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    color: #007bff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.workTab:hover {
+    background-color: #e2e6ea;
+}
+
+.submitWorkButton {
+    padding: 10px 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submitWorkButton:hover {
+    background-color: #218838;
+}
+
+.worksGrid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); 
+    display: flex; 
+    flex-wrap: wrap;
+    justify-content:space-around;
+    gap: 20px; 
+}
+
+/* .worksGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+  } */
